@@ -1,9 +1,10 @@
 {
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05"; # Hint: Don't forget to bump lanzaboote as well.
+    nixpkgs.url = "nixpkgs/nixos-26.11"; # Hint: Don't forget to bump lanzaboote as well.
     unstable.url = "nixpkgs/nixos-unstable";
     lanzaboote = {
-      url = "github:nix-community/lanzaboote/v1.0.0";
+      # https://github.com/nix-community/lanzaboote
+      url = "github:nix-community/lanzaboote/v1.2.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # https://github.com/yuezk/GlobalProtect-openconnect#nixos

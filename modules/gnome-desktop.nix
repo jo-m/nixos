@@ -28,7 +28,6 @@
   environment.gnome.excludePackages =
     (with pkgs; [
       gnome-console # use gnome-terminal instead
-      gnome-photos
       gnome-tour
     ])
     ++ (with pkgs; [
