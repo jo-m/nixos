@@ -28,6 +28,4 @@
     enable = true;
     pkiBundle = "/var/lib/sbctl";
   };
-
-  boot.initrd.luks.devices."luks-aad5ea7d-9f2e-470f-8642-d269998e034c".device = "/dev/disk/by-uuid/aad5ea7d-9f2e-470f-8642-d269998e034c";
 }
