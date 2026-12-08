@@ -1,9 +1,9 @@
 # Packages - GUI and Desktop apps.
-{
-  pkgs,
-  unstablePkgs,
-  ...
-}: {
+{pkgs, ...}: {
+  nixpkgs.overlays = [
+    (import ../overlays/joplin.nix)
+  ];
+
   # Install firefox.
   programs.firefox.enable = true;
 
@@ -48,7 +48,7 @@
     solaar
     transmission_4
     transmission_4-gtk
-    unstablePkgs.joplin-desktop # Error: In order to synchronise, please upgrade your application to version 3.7.0+. TODO: Revert to stable.
+    joplin-desktop
     v4l-utils
     vlc
     vscodium
