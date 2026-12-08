@@ -3,6 +3,10 @@
 switch:
 	sudo nixos-rebuild switch --flake . -L
 
+.PHONY: boot
+boot:
+	sudo nixos-rebuild boot --flake . -L
+
 .PHONY: upgrade
 upgrade:
 	nix flake update
